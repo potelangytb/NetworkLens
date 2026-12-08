@@ -4,7 +4,7 @@
 
 Record how many bytes each game object sends and receives, spot the one that floods the network, and replay any past frame in a standalone viewer.
 
-![NetworkLens Viewer](docs/viewer.png)
+![NetworkLens Viewer](docs/viewer.png.png)
 
 ## Features
 
